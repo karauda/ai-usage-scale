@@ -20,17 +20,17 @@
     "verify": "npm run check && npm run build && npm test && npm run check:dist"
   },
   "dependencies": {
-    "astro": "^7.3.8"
+    "astro": "^7.5.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.9",
-    "@astrojs/sitemap": "^3.7.4",
-    "@axe-core/playwright": "^4.13.0",
-    "@playwright/test": "^1.64.0",
+    "@astrojs/check": "^0.9.12",
+    "@astrojs/sitemap": "^3.7.7",
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.65.2",
     "@resvg/resvg-js": "^2.6.2",
     "ajv": "^8.20.0",
     "ajv-formats": "^3.0.1",
-    "opentype.js": "^2.0.0",
+    "opentype.js": "^2.0.1",
     "typescript": "^5.9.3"
   }
 }
